@@ -32,3 +32,9 @@ o perfil é preservado). **Apply settings at login** cria uma entrada em
 - `bin/build` — compila em `build/`
 - `bin/test` — compila e roda os testes offscreen
 - `cmake --install build --prefix ~/.local` — instala para o usuário (lançador de apps)
+
+## Repositório
+
+- Principal (Gitea): `gitea.lab.internal:santosalves/visionctl.git`
+- Réplica (GitHub): https://github.com/santosalves/visionctl — espelhada
+  automaticamente a cada push no Gitea (push mirror server-side)
