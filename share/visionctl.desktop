@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Vision Control
+Comment=Control the HyperX webcam picture, exposure and framing
+Exec=visionctl
+Icon=visionctl
+Terminal=false
+Categories=Utility;
+StartupWMClass=visionctl
